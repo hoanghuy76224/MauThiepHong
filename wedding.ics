@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dino Wedding Service//MauThiepHong//VI
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mau_thiep_hong-20122026@khunglongcon.com
+DTSTAMP:20261208T000000Z
+DTSTART:20261220T033000Z
+DTEND:20261220T063000Z
+SUMMARY:Tiệc cưới Thu Thuỷ & Hoàng Vũ
+LOCATION:GEM Center\, Tầng 4\, 8 Nguyễn Bỉnh Khiêm\, Đa Kao\, TP. Hồ Chí Minh
+DESCRIPTION:Trân trọng kính mời quý gia đình chung vui cùng Thu Thuỷ & Hoàng Vũ.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1 @@
+(function(root){'use strict';const endpoint='https://mau-thiep-hong.khunglongcon.com/';root.InviteLinks={endpoint,create(value){const name=String(value||'').trim().normalize('NFC');if(!name||name.length>80)throw Error('Tên khách cần từ 1 đến 80 ký tự.');const url=new URL(location.pathname,location.origin);url.searchParams.set('guest',name);return url.href;}};})(window);

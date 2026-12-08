@@ -1,0 +1,33 @@
+/* Exact keyframes and easing from the public Thiệp Hồng preview. */
+.reference-motion{opacity:0;transform-origin:center center}
+@keyframes fadeInLeft{from{opacity:0;transform:translate3d(-100%,0,0)}to{opacity:1;transform:translateZ(0)}}
+@keyframes fadeInRight{from{opacity:0;transform:translate3d(100%,0,0)}to{opacity:1;transform:translateZ(0)}}
+@keyframes fadeInUp{from{opacity:0;transform:translate3d(0,100%,0)}to{opacity:1;transform:translateZ(0)}}
+@keyframes zoomIn{0%{opacity:0;transform:scale3d(.3,.3,.3)}50%{opacity:1}}
+.opening-photo{padding:0;overflow:hidden}.cover-slide{position:absolute;inset:0;opacity:0;pointer-events:none;animation-duration:2s;animation-fill-mode:both}.cover-slide img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}.cover-active{opacity:1}.ani-zoom-in{opacity:1;animation-name:aniZoomIn;transform-origin:left center}.ani-zoom-out{opacity:1;animation-name:aniZoomOut}
+@keyframes aniZoomIn{from{transform:translate3d(100%,0,0) scale(1.5);animation-timing-function:cubic-bezier(.8,0,.2,1)}to{transform:translateZ(0) scale(1)}}
+@keyframes aniZoomOut{from{transform:translateZ(0);animation-timing-function:cubic-bezier(.8,0,.2,1)}to{transform:translate3d(-100%,0,0)}}
+@font-face{font-family:EdwardianScriptRegular;src:url(assets/edwardian.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Ebgaramond Regular';src:url(assets/ebgaramond.woff2) format('woff2');font-display:swap}
+body.gate-closed{overflow:hidden}
+.split-envelope-opening{position:fixed;inset:0;z-index:999999;overflow:hidden;container-type:size;background:var(--se-bg);cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:opacity var(--se-fade-duration) ease var(--se-fade-start);--se-bg:#3f0d10;--se-text:#ecdeca;--se-names-font:'EdwardianScriptRegular';--se-serif-font:'Ebgaramond Regular';--se-total:2000ms;--se-shadow-out:960ms;--se-fade-start:1260ms;--se-fade-duration:740ms;--se-guest-fade:1000ms}
+.split-envelope-opening:focus{outline:none}.split-envelope-opening:focus-visible{outline:2px solid #ffffffb3;outline-offset:-4px}.split-envelope-opening.is-opening{background:transparent;opacity:0;pointer-events:none}
+.split-envelope-opening .se-flap,.split-envelope-opening .se-pocket{position:absolute;inset:0;transform:translateZ(0);transition:transform var(--se-total) cubic-bezier(.65,0,.35,1);will-change:transform}
+.split-envelope-opening .se-paper{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible}
+.split-envelope-opening.is-opening .se-flap{transform:translate3d(0,var(--se-flap-shift),0)}.split-envelope-opening.is-opening .se-pocket{transform:translate3d(0,var(--se-pocket-shift),0)}
+.split-envelope-opening .se-flap-shadow{opacity:0}.split-envelope-opening.is-opening .se-flap-shadow{animation:se-shadow-pulse var(--se-shadow-out) ease-in-out both}
+.split-envelope-opening .se-flap-content{position:absolute;left:0;right:0;top:22%;height:18%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:0 8%;color:var(--se-text);text-align:center;animation:se-rise-in .9s ease-out .3s both}
+.split-envelope-opening .se-flap-content>p,.split-envelope-opening .se-invite-inner>p{margin:0;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.split-envelope-opening .se-headline{font-family:var(--se-serif-font),'Times New Roman',serif;font-size:calc(clamp(10px,3.6cqw,14px)*var(--fit,1));line-height:1.4;letter-spacing:.32em;text-transform:uppercase;padding-left:.32em}
+.split-envelope-opening .se-names{font-family:var(--se-names-font),var(--se-serif-font),cursive;font-size:calc(clamp(24px,9.8cqw,38px)*var(--fit,1));line-height:1.3;padding:.12em .2em}
+.split-envelope-opening .se-seal-wrap{position:absolute;left:var(--se-tip-x);top:var(--se-tip-y);width:var(--se-seal-size);height:var(--se-seal-size);margin-left:calc(var(--se-seal-size)/-2);margin-top:calc(var(--se-seal-size)/-2)}
+.split-envelope-opening .se-seal{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 3px 6px #00000059);pointer-events:none;animation:se-seal-pulse .67s ease-in-out infinite}.split-envelope-opening.is-opening .se-seal{animation:none}
+.split-envelope-opening .se-invite{position:absolute;left:0;right:0;top:var(--se-invite-top);padding:0 8%;color:var(--se-text);text-align:center;transition:opacity var(--se-guest-fade) ease}.split-envelope-opening.is-opening .se-invite{opacity:0}
+.split-envelope-opening .se-invite-inner{display:flex;flex-direction:column;align-items:center;gap:6px;animation:se-rise-in .9s ease-out .45s both}
+.split-envelope-opening .se-invite-line{font-family:var(--se-serif-font),'Times New Roman',serif;font-size:clamp(10px,3.3cqw,13px);line-height:1.4;letter-spacing:.24em;text-transform:uppercase;padding-left:.24em;opacity:.85}
+.split-envelope-opening .se-guest-name{font-family:var(--se-names-font),var(--se-serif-font),cursive;font-size:calc(clamp(18px,7.2cqw,28px)*var(--fit,1));line-height:1.3;padding:.1em .2em}
+@keyframes se-rise-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes se-seal-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes se-shadow-pulse{0%{opacity:0}27%{opacity:1}100%{opacity:0}}
+.split-envelope-opening.is-reduced{transition:opacity .3s}.split-envelope-opening.is-reduced .se-flap,.split-envelope-opening.is-reduced .se-pocket{transform:none;transition:none}.split-envelope-opening.is-reduced .se-flap-shadow{animation:none}
+@media(prefers-reduced-motion:reduce){.reference-motion{opacity:1;animation:none!important}.split-envelope-opening .se-flap-content,.split-envelope-opening .se-invite-inner,.split-envelope-opening .se-seal{animation:none}}
